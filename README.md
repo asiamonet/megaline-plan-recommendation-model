@@ -12,9 +12,6 @@ from subscribers who have already transitioned to the new plans. The primary
 objective is to achieve the highest possible accuracy, with a minimum threshold
 of **0.75** on the test set.
 
-> **Note:** Data preprocessing was completed in a prior phase of this project.
-> This notebook begins directly at the modeling stage.
-
 ---
 
 ## Business Problem
